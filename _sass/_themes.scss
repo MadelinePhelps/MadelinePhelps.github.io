@@ -164,24 +164,24 @@ html[data-theme-setting="light"] {
 
 // Copper (clementine) accent, light mode
 html[data-accent="copper"] {
-  --global-bg-color: #FFF9EF;
-  --global-card-bg-color: #FFEED6;
-  --global-theme-color: #B83C09;
-  --global-hover-color: #F97316;
-  --global-hover-text-color: #1C1917;
-  --global-button-bg-color: #FF8A1F;
-  --global-button-text-color: #1C1917;
+  --global-bg-color: #fff9ef;
+  --global-card-bg-color: #ffeed6;
+  --global-theme-color: #b83c09;
+  --global-hover-color: #f97316;
+  --global-hover-text-color: #1c1917;
+  --global-button-bg-color: #ff8a1f;
+  --global-button-text-color: #1c1917;
 }
 
 // Copper (clementine) accent, dark mode (two attributes, so it beats both blocks above)
 html[data-theme="dark"][data-accent="copper"] {
-  --global-bg-color: #1C1814;
-  --global-card-bg-color: #2A221A;
-  --global-theme-color: #FFA24C;
-  --global-hover-color: #FFC285;
-  --global-hover-text-color: #16181C;
-  --global-button-bg-color: #FFA24C;
-  --global-button-text-color: #16181C;
+  --global-bg-color: #1c1814;
+  --global-card-bg-color: #2a221a;
+  --global-theme-color: #ffa24c;
+  --global-hover-color: #ffc285;
+  --global-hover-text-color: #16181c;
+  --global-button-bg-color: #ffa24c;
+  --global-button-text-color: #16181c;
 }
 
 html[data-theme-setting="dark"] {

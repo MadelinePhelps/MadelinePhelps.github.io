@@ -4,7 +4,7 @@ title: SAMOS Lab
 description: 2024–2025 | SAMOS Lab, UCSD | Undergraduate Researcher | Individual with mentorship
 img: assets/img/SAMOS/SAMOSCover.png
 importance: 2
-category: 
+category:
 
 year: 2024–2025
 img_alt: "3D plot of Earth as a sphere surrounded by scattered data points"
