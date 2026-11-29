@@ -54,52 +54,47 @@ ninja.data = [{
         },
       },{id: "projects-composite-layups",
           title: 'Composite Layups',
-          description: "2022 to 2025 - Various composite manufacturing projects for complex geometries showcasing core design for manufacturing and process creativity.",
+          description: "2022–2025 | Various | Team Projects",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Composites/";
             },},{id: "projects-lab-projects",
           title: 'Lab Projects',
-          description: "2021 to 2025 - An exhibit of the projects done in lab courses at the University of California, San Diego.",
+          description: "2021–2025 | UCSD Lab Courses | Teams of 2-4",
           section: "Projects",handler: () => {
               window.location.href = "/projects/LabProjects/";
             },},{id: "projects-nasa-jpl-mars-smallsat-concepts",
           title: 'NASA JPL: Mars SmallSat Concepts',
-          description: "2024 - Development of 2 Mars SmallSat mission concepts contributing architecture designs and trade studies in elements relevant to a SmallSat size constraint.",
+          description: "2024 | NASA JPL | Advanced Design Engineering Intern | Individual with mentorship",
           section: "Projects",handler: () => {
               window.location.href = "/projects/MarsSmallSatConcepts/";
             },},{id: "projects-nasa-jpl-multi-payload-mission-design-tools",
           title: 'NASA JPL: Multi-Payload Mission Design Tools',
-          description: "2025 - Description of participation in a multi-day international design study for a Mars SmallSat transporter requiring development of mission design tools using JavaScript to streamline multi-payload systems engineering.",
+          description: "2025 | NASA JPL | Advanced Design Engineering Intern | Intern Team of 3",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Multi-PayloadMissionDesignTools/";
             },},{id: "projects-nacelle-component-prototyping",
           title: 'Nacelle Component Prototyping',
-          description: "2023 - Research and technology role at Collins Aerospace optimizing thermoplastic manipulation jig and prototyping manufacturing methods for Nacelle component replacements.",
+          description: "2023 | Collins Aerospace | Research and Technology Intern | Intern Team of 3",
           section: "Projects",handler: () => {
               window.location.href = "/projects/NacelleComponentPrototyping/";
             },},{id: "projects-custom-random-positioning-machine",
           title: 'Custom Random Positioning Machine',
-          description: "2025-2026 - Presented at COSPAR 2026 and ASGSR 2026 - Design and build of a custom benchtop RPM with a fluidics passthrough",
+          description: "2025–2026 | ANTA Biotech | Lead Engineer | Interdisciplinary Team of 5",
           section: "Projects",handler: () => {
               window.location.href = "/projects/RPM/";
             },},{id: "projects-rocket-recovery-system",
           title: 'Rocket Recovery System',
-          description: "2022 to 2026 - Presented at AIAA SciTech 2026 - Design and test of a dual deployment recovery system for a 30,000 ft apogee bi-prop rocket.",
+          description: "2022–2026 | SEDS UCSD | Lead Recovery Engineer | Team of 4",
           section: "Projects",handler: () => {
               window.location.href = "/projects/RocketRecoverySystem/";
-            },},{id: "projects-samos-lab",
-          title: 'SAMOS Lab',
-          description: "2024 to 2025 - Literature review on satellite ablation modeling techniques.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/SAMOSLab/";
             },},{id: "projects-statistical-orbit-determination",
           title: 'Statistical Orbit Determination',
-          description: "2024 - Analyzed the orbital motion of a satellite using 3 ground viewpoints and projected dynamics starting from a known location to generate an approximate location ellipsoid using a Kalman filter.",
+          description: "2024 | UCSD Course Project | Individual",
           section: "Projects",handler: () => {
               window.location.href = "/projects/StatisticalOrbitDetermination/";
             },},{id: "projects-titan-wig-glider",
           title: 'Titan WIG Glider',
-          description: "2025 - Wing In Ground effect remote control aircraft designed and built in a team of 3. I designed and implemented a number of core elements described here.",
+          description: "2025 | UCSD Senior Capstone Project | Engineer | Team of 3",
           section: "Projects",handler: () => {
               window.location.href = "/projects/TitanWIGGlider/";
             },},{
