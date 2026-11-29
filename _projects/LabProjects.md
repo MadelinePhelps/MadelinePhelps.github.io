@@ -2,7 +2,7 @@
 layout: page
 title: Lab Projects
 description: 2021 to 2025 - An exhibit of the projects done in lab courses at the University of California, San Diego.
-img: assets/img/Labs/LabsCover.jpg
+img: assets/img/Labs/LabsCover.png
 importance: 9
 category: All Projects
 ---

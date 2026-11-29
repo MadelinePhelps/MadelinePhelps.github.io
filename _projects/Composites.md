@@ -2,7 +2,7 @@
 layout: page
 title: Composite Layups
 description: 2022 to 2025 - Various composite manufacturing projects for complex geometries showcasing core design for manufacturing and process creativity.
-img: assets/img/Composites/CompositeFin_Cover.jpg
+img: assets/img/Composites/CompositeFin_Cover.png
 importance: 8
 category: All Projects
 giscus_comments: false

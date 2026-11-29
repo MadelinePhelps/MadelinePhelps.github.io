@@ -2,7 +2,7 @@
 layout: page
 title: Statistical Orbit Determination
 description: 2024 - Analyzed the orbital motion of a satellite using 3 ground viewpoints and projected dynamics starting from a known location to generate an approximate location ellipsoid using a Kalman filter.
-img: assets/img/Orbits/OrbitsCover.jpg
+img: assets/img/Orbits/OrbitsCover.png
 importance: 6
 category: All Projects
 ---
