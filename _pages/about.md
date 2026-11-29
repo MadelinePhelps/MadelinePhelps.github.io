@@ -43,7 +43,7 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/madeline-phelps) or re
 {% assign featured_projects = site.projects | where_exp: "p", "p.featured" | sort: "featured" %}
 
 <div class="projects">
-  <div class="row row-cols-1">
+  <div class="row row-cols-1 row-cols-md-3">    
     {% for project in featured_projects %}
       <div class="col mb-4">
         <a href="{{ project.url | relative_url }}">

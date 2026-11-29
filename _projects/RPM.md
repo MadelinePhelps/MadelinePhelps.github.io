@@ -1,77 +1,49 @@
 ---
 layout: page
 title: Custom Random Positioning Machine
-description: 2025-2026 - Presented at COSPAR 2026 and ASGSR 2026 - Design and build of a custom benchtop RPM with a fluidics passthrough
+description: 2025–2026 | ANTA Biotech | Lead Engineer | Interdisciplinary Team of 5
 img: assets/img/RPM/CoverRPM.jpg
 importance: 1
 category: All Projects
 related_publications: false
 
-featured: 1 # position on the homepage (1, 2, 3)
-year: 2026 # completion year
+featured: 1
+year: 2026
 img_alt: "Random positioning machine portrait with 3D printed frame and fluid tubing snaking through 2 rotating frames."
 banner_position: banner-upper
 ---
 
-{% capture banner_class %}banner-img {{ page.banner_position }} rounded z-depth-1{% endcapture %}
-{% include figure.liquid loading="eager" path=page.img alt=page.img_alt class=banner_class %}
+<h3>Goal</h3>
+<p>Build a random positioning machine (RPM) with a fluidics passthrough for ANTA's unique experiment constraints</p>
 
-Lead Engineer | Interdisciplinary Team of 5
+<p><i><b>Skills:</b> Python · Data visualization · Accelerometer data analysis · CAD · 3D printing (PLA) · COTS component integration · Fluidics · Test design · Technical writing</i></p>
 
 <div class="row">
-    <div class="col-sm mt-2 mt-md-0">
+    <div class="col-sm-5 mt-2 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/RPM/RPM-topdown.jpg" title="Top-down view of final random positioning machine" alt="Black 3D printed Random positioning machine with syringe and tubing on the experiment platform." class="img-fluid rounded z-depth-1" %}
     </div>
-    <div class="col-sm mt-2 mt-md-0">
-        Goal Statement
-    </div>
-</div>
-
-<div class="row">
-    <div class="col-sm-8 mt-2 mt-md-0">
+    <div class="col-sm-7 mt-2 mt-md-0">
         <h3>My Contributions</h3>
         <ul>
-            <li>Designed dual-deployment recovery system for 20 ft long, 140 lb liquid bi-propellant rocket with 30,000 ft apogee.</li>
-            <li>Calculated maximum shock force of 2000 lbf from parachute deployment using 2 methods to constrain limits for relevant component design.</li>
-            <li>Designed pyrotechnic actuation system for test maximizing safety.</li>
-            <li>Designed and executed 5 unique tests for component and system verification.</li>
-            <li>Led test procedures for ground tests coordinating 10 team members to assist and collect media data.</li>
-            <li>Organized launch test of recovery system coordinating with Friends of Amateur Rocketry (FAR) for a class M solid motor vehicle and test capabilities. </li>
-            <li>Wired and initialized Proton flight computer for altimeter and force data.</li>
-            <li>Integrated recovery bay system with solid motor system for launch test.</li>
-            <li>Launched solid motor rocket; achieved partial dual deployment. Test analysis section coming Dec 2026</li>
-            <li>Wrote a technical research paper on the design and test of the recovery system that was presented at AIAA SciTech in Jan 2026.</li>
-        </ul>  
+            <li>Built a random positioning machine adding a fluidics passthrough so fluids can be integrated mid-experiment.</li>
+            <li>Scaled the design to accommodate more complex payload setups using only commercial off-the-shelf (COTS) components and PLA 3D printed parts, including the fluidics passthrough.</li>
+            <li>Built a gravity vector trace model with a heat density plot in Python to show that the random walk algorithm produces sufficient randomness.</li>
+            <li>Verified simulated reduced-gravity with accelerometer data (0.06 g).</li>
+        </ul>
     </div>
-    <div class="col-sm-4 mt-2 mt-md-0">
-        <i>Skills Used: MATLAB, numerical analysis, component design, 3D printing, power tools such as sanders, power saws, and drills, CAD, soldering, avionics integration, Arduino IDE, system integration, component and system testing, solid rocket launch, technical writing</i>    
-        </div>
 </div>
-
+<br>
 <div class="row">
     <div class="col-sm mt-2 mt-md-0">
-        Outcome Statement
+        <h3>Outcome</h3>
+        <p><b>  </b></p>
+        <p>Delivered a working open source RPM with fluid integration for spaceflight readiness testing. Presented the design at the 46th COSPAR Scientific Assembly in August 2026, with the fluid integration work to be presented at the 42nd Annual ASGSR Meeting in December 2026.</p>
     </div>
     <div class="col-sm mt-2 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/RPM/RPM-topdown.jpg" title="Top-down view of final random positioning machine" alt="Black 3D printed Random positioning machine with syringe and tubing on the experiment platform." class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/RPM/CoverRPM.jpg" title="Random Positioning Machine" alt="Random positioning machine portrait with 3D printed frame and fluid tubing snaking through 2 rotating frames." class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
 <h3>Publications</h3>
-<b>AIAA SciTech 2026 Forum: [Design and Test of Dual Deployment Recovery System for Collegiate High-Powered Liquid Rocketry](https://arc.aiaa.org/doi/10.2514/6.2026-1063)</b>
-
-<h3>Image Gallery</h3>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/RecoveryProject/VIIpost.png" title="Old Vehicle Post Ground Test" alt="Disassembled rocket recovery system with visible parachutes, lines, and recovery bay." class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/RecoveryProject/TrashCan.png" title="Avionics Bay Integration" alt="Avionics bay with wiring, and parachute anchor mechanisms" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/RecoveryProject/allUp.png" title="Solid Motor Test Vehicle All Up" alt="Recovery team pointing to 15 foot solid rocket with recovery system on top" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    <b>Left:</b> System test of old vehicle to verify calculations and design approach. <b>Middle:</b> Avionics bay of test and flight vehicle integrated for flight test. <b>Right:</b> Solid motor vehicle on launch rail for flight test.
-</div>
+<p><b>46th COSPAR Scientific Assembly (Florence, August 2026): [Adaptation of Open Source RPM Design for Spaceflight Experiments](https://www.cospar-assembly.org/user/download.php)</b></p>
+<p><b>42nd Annual ASGSR Meeting (Crystal City, VA, December 2026): Adapting an Open Source Random Positioning Machine for Mid-Experiment Fluid Integration in Ground-Based Spaceflight Validation Experiments</b> <i>(upcoming)</i></p>
