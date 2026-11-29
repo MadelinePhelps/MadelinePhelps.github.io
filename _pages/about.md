@@ -41,6 +41,7 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/madeline-phelps) or re
 <h3>Featured Projects</h3>
 
 {% assign featured_projects = site.projects | where_exp: "p", "p.featured" | sort: "featured" %}
+
 <div class="projects">
   <div class="row row-cols-1">
     {% for project in featured_projects %}

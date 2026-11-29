@@ -7,16 +7,14 @@ importance: 1
 category: All Projects
 related_publications: false
 
-featured: 1   # position on the homepage (1, 2, 3)
-year: 2026    # completion year
+featured: 1 # position on the homepage (1, 2, 3)
+year: 2026 # completion year
 img_alt: "Random positioning machine portrait with 3D printed frame and fluid tubing snaking through 2 rotating frames."
-banner_position: banner-upper 
+banner_position: banner-upper
 ---
-
 
 {% capture banner_class %}banner-img {{ page.banner_position }} rounded z-depth-1{% endcapture %}
 {% include figure.liquid loading="eager" path=page.img alt=page.img_alt class=banner_class %}
-
 
 Lead Engineer | Interdisciplinary Team of 5
 

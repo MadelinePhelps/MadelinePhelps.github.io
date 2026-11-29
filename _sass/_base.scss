@@ -1457,18 +1457,34 @@ article li a:not(.btn) {
 }
 
 // Where the banner crop focuses (horizontal vertical)
-.banner-top    { object-position: center top; }
-.banner-upper  { object-position: center 25%; }
-.banner-lower  { object-position: center 75%; }
-.banner-bottom { object-position: center bottom; }
-.banner-left   { object-position: left center; }
-.banner-right  { object-position: right center; }
+.banner-top {
+  object-position: center top;
+}
+.banner-upper {
+  object-position: center 25%;
+}
+.banner-lower {
+  object-position: center 75%;
+}
+.banner-bottom {
+  object-position: center bottom;
+}
+.banner-left {
+  object-position: left center;
+}
+.banner-right {
+  object-position: right center;
+}
 
 // Accent toggle: show the icon for the accent theme
-#accent-toggle-lemon,
-#accent-toggle-iceberg {
+#accent-toggle-lemon {
   padding-left: 10px;
   padding-top: 12px;
+  display: block;
+}
+#accent-toggle-iceberg {
+  padding-left: 10px;
+  padding-top: 7px;
   display: block;
 }
 
@@ -1482,6 +1498,10 @@ article li a:not(.btn) {
 }
 
 html[data-accent="copper"] {
-  #accent-toggle-lemon { display: none; }
-  #accent-toggle-iceberg { display: block; }
+  #accent-toggle-lemon {
+    display: none;
+  }
+  #accent-toggle-iceberg {
+    display: block;
+  }
 }
