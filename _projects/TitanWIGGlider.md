@@ -37,7 +37,7 @@ banner_position:
 <div class="row">
     <div class="col-sm mt-2 mt-md-0">
         <h3>Outcome</h3>
-        <p><b>Your one-sentence summary of the outcome goes here.</b></p>
+        <p><b>  </b></p>
         <p>Modified the design for the surface conditions of Saturn's moon Titan and gave a technical and poster presentation on the result. Add the rest of your outcome text here.</p>
     </div>
     <div class="col-sm mt-2 mt-md-0">

@@ -15,4 +15,4 @@ bundle exec jekyll serve
 
 - Revamped project template for easier reading
 - New project, ProjectVault: a local database I built to track progress on crafts and long-term project milestones.
-- New mentoring addition: A class taught in an intro to engineering course within UCSD's MAE Department. Course instructor Hortense Gerardo.
+- New mentoring addition: A class taught in an intro to engineering course within UCSD's MAE Department. Course instructor: Hortense Gerardo.
